@@ -12,5 +12,6 @@ deployments.local.json
 .DS_Store
 *.swp
 .idea/
-.vscode/*
 !.vscode/extensions.json
+config.bat
+node_modules
