@@ -38,6 +38,8 @@ import subprocess
 import sys
 import tomllib
 
+import utils.transport
+import utils.session
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POLICY_FILE = os.path.join(ROOT, "audit.toml")
 WASM_TARGET = "wasm32-unknown-unknown"
