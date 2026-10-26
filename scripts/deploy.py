@@ -63,6 +63,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+import utils.transport
+import utils.session
 SCHEMA_VERSION = 1
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEPLOYMENTS_DIR = REPO_ROOT / "deployments"
